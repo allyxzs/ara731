@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#f3e7cf"/>
+<line x1="60" y1="110" x2="60" y2="390" stroke="#b99b62" stroke-width="1"/>
+<line x1="88" y1="110" x2="88" y2="390" stroke="#b99b62" stroke-width="1"/>
+<line x1="116" y1="110" x2="116" y2="390" stroke="#b99b62" stroke-width="1"/>
+<line x1="144" y1="110" x2="144" y2="390" stroke="#b99b62" stroke-width="1"/>
+<line x1="172" y1="110" x2="172" y2="390" stroke="#b99b62" stroke-width="1"/>
+<line x1="200" y1="110" x2="200" y2="390" stroke="#b99b62" stroke-width="1"/>
+<line x1="228" y1="110" x2="228" y2="390" stroke="#b99b62" stroke-width="1"/>
+<line x1="256" y1="110" x2="256" y2="390" stroke="#b99b62" stroke-width="1"/>
+<line x1="284" y1="110" x2="284" y2="390" stroke="#b99b62" stroke-width="1"/>
+<line x1="312" y1="110" x2="312" y2="390" stroke="#b99b62" stroke-width="1"/>
+<line x1="340" y1="110" x2="340" y2="390" stroke="#b99b62" stroke-width="1"/>
+<line x1="368" y1="110" x2="368" y2="390" stroke="#b99b62" stroke-width="1"/>
+<line x1="396" y1="110" x2="396" y2="390" stroke="#b99b62" stroke-width="1"/>
+<line x1="424" y1="110" x2="424" y2="390" stroke="#b99b62" stroke-width="1"/>
+<line x1="452" y1="110" x2="452" y2="390" stroke="#b99b62" stroke-width="1"/>
+<line x1="480" y1="110" x2="480" y2="390" stroke="#b99b62" stroke-width="1"/>
+<line x1="508" y1="110" x2="508" y2="390" stroke="#b99b62" stroke-width="1"/>
+<line x1="536" y1="110" x2="536" y2="390" stroke="#b99b62" stroke-width="1"/>
+<line x1="564" y1="110" x2="564" y2="390" stroke="#b99b62" stroke-width="1"/>
+<line x1="592" y1="110" x2="592" y2="390" stroke="#b99b62" stroke-width="1"/>
+<line x1="620" y1="110" x2="620" y2="390" stroke="#b99b62" stroke-width="1"/>
+<line x1="648" y1="110" x2="648" y2="390" stroke="#b99b62" stroke-width="1"/>
+<line x1="676" y1="110" x2="676" y2="390" stroke="#b99b62" stroke-width="1"/>
+<line x1="704" y1="110" x2="704" y2="390" stroke="#b99b62" stroke-width="1"/>
+<line x1="732" y1="110" x2="732" y2="390" stroke="#b99b62" stroke-width="1"/>
+<line x1="760" y1="110" x2="760" y2="390" stroke="#b99b62" stroke-width="1"/>
+<line x1="60" y1="110" x2="760" y2="110" stroke="#b99b62" stroke-width="1"/>
+<line x1="60" y1="138" x2="760" y2="138" stroke="#b99b62" stroke-width="1"/>
+<line x1="60" y1="166" x2="760" y2="166" stroke="#b99b62" stroke-width="1"/>
+<line x1="60" y1="194" x2="760" y2="194" stroke="#b99b62" stroke-width="1"/>
+<line x1="60" y1="222" x2="760" y2="222" stroke="#b99b62" stroke-width="1"/>
+<line x1="60" y1="250" x2="760" y2="250" stroke="#b99b62" stroke-width="1"/>
+<line x1="60" y1="278" x2="760" y2="278" stroke="#b99b62" stroke-width="1"/>
+<line x1="60" y1="306" x2="760" y2="306" stroke="#b99b62" stroke-width="1"/>
+<line x1="60" y1="334" x2="760" y2="334" stroke="#b99b62" stroke-width="1"/>
+<line x1="60" y1="362" x2="760" y2="362" stroke="#b99b62" stroke-width="1"/>
+<line x1="60" y1="390" x2="760" y2="390" stroke="#b99b62" stroke-width="1"/>
+<rect x="48" y="98" width="724" height="304" fill="none" stroke="#7a4a21" stroke-width="14" rx="18"/>
+<text x="410" y="52" text-anchor="middle" font-family="Georgia,serif" font-size="28" fill="#4a2c10">ARA 731 · Qualidade de Dados — nota por coluna</text>
+<text x="410" y="82" text-anchor="middle" font-family="Georgia,serif" font-size="16" fill="#7a4a21">demo exemplo/clientes.csv · nota geral 95.3/100 · 11 anomalias separadas</text>
+<rect x="83" y="161" width="54" height="229" rx="24" fill="#d9a521" stroke="#7a4a21" stroke-width="2"/>
+<text x="110" y="151" text-anchor="middle" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#4a2c10">100.0</text>
+<text x="110" y="428" text-anchor="middle" font-family="Georgia,serif" font-size="15" fill="#4a2c10">id</text>
+<rect x="183" y="161" width="54" height="229" rx="24" fill="#d9a521" stroke="#7a4a21" stroke-width="2"/>
+<text x="210" y="151" text-anchor="middle" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#4a2c10">100.0</text>
+<text x="210" y="428" text-anchor="middle" font-family="Georgia,serif" font-size="15" fill="#4a2c10">nome</text>
+<rect x="283" y="172" width="54" height="218" rx="24" fill="#d9a521" stroke="#7a4a21" stroke-width="2"/>
+<text x="310" y="162" text-anchor="middle" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#4a2c10">95.2</text>
+<text x="310" y="428" text-anchor="middle" font-family="Georgia,serif" font-size="15" fill="#4a2c10">email</text>
+<rect x="383" y="176" width="54" height="214" rx="24" fill="#d9a521" stroke="#7a4a21" stroke-width="2"/>
+<text x="410" y="166" text-anchor="middle" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#4a2c10">93.2</text>
+<text x="410" y="428" text-anchor="middle" font-family="Georgia,serif" font-size="15" fill="#4a2c10">idade</text>
+<rect x="483" y="172" width="54" height="218" rx="24" fill="#d9a521" stroke="#7a4a21" stroke-width="2"/>
+<text x="510" y="162" text-anchor="middle" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#4a2c10">95.2</text>
+<text x="510" y="428" text-anchor="middle" font-family="Georgia,serif" font-size="15" fill="#4a2c10">valor_compra</text>
+<rect x="583" y="167" width="54" height="223" rx="24" fill="#d9a521" stroke="#7a4a21" stroke-width="2"/>
+<text x="610" y="157" text-anchor="middle" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#4a2c10">97.2</text>
+<text x="610" y="428" text-anchor="middle" font-family="Georgia,serif" font-size="15" fill="#4a2c10">data_cadastro</text>
+<rect x="683" y="161" width="54" height="229" rx="24" fill="#d9a521" stroke="#7a4a21" stroke-width="2"/>
+<text x="710" y="151" text-anchor="middle" font-family="Georgia,serif" font-size="17" font-weight="bold" fill="#4a2c10">100.0</text>
+<text x="710" y="428" text-anchor="middle" font-family="Georgia,serif" font-size="15" fill="#4a2c10">estado</text>
+</svg>

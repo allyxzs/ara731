@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <circle cx="96" cy="96" r="88" fill="#7a4a21"/>
+  <circle cx="96" cy="96" r="74" fill="#e2d2ac"/>
+  <g stroke="#9c7c46" stroke-width="3">
+    <path d="M48 44v104M72 30v132M96 24v144M120 30v132M144 44v104"/>
+    <path d="M44 48h104M30 72h132M24 96h144M30 120h132M44 144h104"/>
+  </g>
+  <ellipse cx="70" cy="74" rx="24" ry="19" fill="#e7b62c" stroke="#7a5606" stroke-width="3"/>
+  <ellipse cx="122" cy="66" rx="19" ry="15" fill="#e7b62c" stroke="#7a5606" stroke-width="3"/>
+  <ellipse cx="96" cy="118" rx="27" ry="21" fill="#d9a521" stroke="#7a5606" stroke-width="3"/>
+  <ellipse cx="62" cy="66" rx="8" ry="5" fill="#ffe89a"/>
+  <ellipse cx="86" cy="108" rx="9" ry="6" fill="#ffe89a"/>
+  <ellipse cx="138" cy="112" rx="13" ry="9" fill="#7d7668" stroke="#55504a" stroke-width="3"/>
+  <ellipse cx="52" cy="126" rx="11" ry="8" fill="#7d7668" stroke="#55504a" stroke-width="3"/>
+  <circle cx="96" cy="96" r="88" fill="none" stroke="#5d3715" stroke-width="6"/>
+</svg>
