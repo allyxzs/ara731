@@ -1,0 +1,26 @@
+id,nome,email,idade,valor_compra,data_cadastro,estado
+1,Ana Souza,ana.souza@exemplo.com,34,249.90,2026-01-05,SP
+2,Bruno Lima,bruno.lima@exemplo.com,28,129.50,2026-01-06,RJ
+3,Carla Mendes,carla.mendes@exemplo.com,41,389.00,2026-01-07,MG
+4,Diego Rocha,diego.rocha@exemplo.com,25,89.90,2026-01-08,SP
+5,Elisa Prado,elisa.prado@exemplo.com,37,512.30,2026-01-09,PR
+6,Fabio Nunes,fabio.nunes@exemplo.com,31,199.99,2026-01-10,SC
+7,Gabi Teixeira,gabi.teixeira@exemplo.com,29,340.00,2026-01-11,RS
+8,Heitor Alves,heitor.alves@exemplo.com,45,275.40,2026-01-12,BA
+9,Igor Santos,igor.santos@exemplo.com,33,158.75,2026-01-13,SP
+10,Julia Costa,julia.costa@exemplo.com,26,430.20,2026-01-14,RJ
+11,Kaique Melo,kaique.melo@exemplo.com,30,210.00,2026-01-15,GO
+12,Lara Vieira,lara.vieira@exemplo.com,38,365.60,2026-01-16,MG
+13,Marcos Dias,marcos.dias@exemplo.com,52,98.40,2026-01-17,CE
+14,Nina Barros,nina.barros@exemplo.com,24,620.00,2026-01-18,SP
+15,Otavio Reis,otavio.reis@exemplo.com,47,145.25,2026-01-19,PE
+16,Paula Freitas,paula.freitas@exemplo.com,36,298.90,2026-01-20,DF
+17,Rafael Gomes,rafael.gomes@exemplo.com,999,180.00,2026-01-21,SP
+18,Sara Pinto,sara-sem-arroba.exemplo.com,32,225.50,2026-01-22,RJ
+19,Tiago Moraes,,29,410.75,2026-01-23,MG
+20,Ursula Leal,ursula.leal@exemplo.com,trinta,175.30,2026-01-24,PR
+21,Vitor Hugo,vitor.hugo@exemplo.com,40,abc,2026-01-25,SP
+22,Wanda Cruz,wanda.cruz@exemplo.com,44,260.00,2026-02-30,BA
+23,Yuri Barros,yuri.barros@exemplo.com,,315.45,2026-01-27,SC
+2,Bruno Lima,bruno.lima@exemplo.com,28,129.50,2026-01-06,RJ
+24,Zeca Amaral,zeca.amaral@exemplo.com,39,98750.00,2026-01-28,SP
